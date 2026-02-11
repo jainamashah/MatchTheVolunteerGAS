@@ -8,6 +8,8 @@ const CASE_SHEET_NAME = "Cases";
 // NOTE: This implementation does NOT rely on Apps Script's Maps service.
 // It uses OneMap (Singapore) geocoding + straight-line distance to rank volunteers.
 
+//some changes
+
 /**
  * Web app entry point - serves the UI
  */
